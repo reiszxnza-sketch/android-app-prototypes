@@ -8,7 +8,7 @@
 
 This collection shows introductory Android application work in Java and Kotlin. The inspected source packages include activities, data classes, adapters, and XML layouts. The projects are presented as prototypes and learning exercises, not production applications.
 
-> **Public portfolio scope:** This repository explains the academic prototypes and may include selected interface previews or small, reviewed code samples. It does **not** contain complete Android projects, credentials, build outputs, or installable APKs.
+> **Public portfolio scope:** This repository contains project descriptions, a structure map, and one simplified Kotlin data-model example. It does **not** contain complete Android projects, credentials, build outputs, or installable APKs.
 
 ## Files in this public repository
 
